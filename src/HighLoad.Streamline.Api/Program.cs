@@ -19,6 +19,7 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 // --- 3. ÍÀÑÒÐÎÉÊÀ ÌÅÒÐÈÊ ---
+// ïðîñòî òåñò
 builder.Services.AddOpenTelemetry()
     .WithMetrics(metrics => metrics
         .AddAspNetCoreInstrumentation()
